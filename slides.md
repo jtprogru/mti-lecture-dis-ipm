@@ -35,3 +35,7 @@ src: ./pages/00-intro/01-plan.md
 ---
 src: ./pages/01-dis/practices.md
 ---
+
+---
+src: ./pages/01-dis/experiment.md
+---
