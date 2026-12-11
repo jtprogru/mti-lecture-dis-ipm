@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" fill="none">
+  <title>Смена у общей доски инцидента</title>
+  <rect x="1" y="1" width="358" height="262" rx="24" fill="#24273a"/>
+  <g stroke="#545972" stroke-width="1" stroke-dasharray="3 6"><path d="M24 64h312M24 136h312M24 208h312M72 22v218M180 22v218M288 22v218"/></g>
+  <rect x="73" y="35" width="214" height="111" rx="10" fill="#363a4f" stroke="#cad3f5" stroke-width="3"/>
+  <path d="M89 118h111m-109-3 24-1 16-52 15 36 13-7 12 23 25-2" stroke="#7dc4e4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M214 65h52m-52 18h38m-38 18h47" stroke="#cad3f5" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#7dc4e4" stroke-width="3"><path d="M180 146v21M87 178v-12h186v12"/><circle cx="180" cy="166" r="4" fill="#7dc4e4"/></g>
+  <g fill="#363a4f" stroke="#cad3f5" stroke-width="3" stroke-linejoin="round">
+    <circle cx="87" cy="193" r="13"/><path d="M63 231q0-24 24-24t24 24z"/>
+    <circle cx="180" cy="188" r="16" stroke="#f5a97f"/><path d="M151 231q0-27 29-27t29 27z" stroke="#f5a97f"/>
+    <circle cx="273" cy="193" r="13"/><path d="M249 231q0-24 24-24t24 24z"/>
+  </g>
+</svg>

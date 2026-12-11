@@ -39,3 +39,7 @@ src: ./pages/01-dis/practices.md
 ---
 src: ./pages/01-dis/experiment.md
 ---
+
+---
+src: ./pages/02-incident/response.md
+---

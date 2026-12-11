@@ -28,3 +28,8 @@
 .time-budget span { text-align: center; padding: 0.7rem 0; font-weight: 700; background: var(--bg-elev); }
 .time-budget span:nth-child(2) { border-inline: 1px dashed var(--fg-muted); background: var(--bg); }
 .time-budget span:last-child { background: color-mix(in srgb, var(--accent-400) 18%, var(--bg)); }
+
+.event-log { display: grid; grid-template-columns: max-content 1fr; margin-top: 1.5rem; }
+.event-log dt { font-variant-numeric: tabular-nums; padding: 0.45rem 1.2rem 0.45rem 0; color: var(--fg-muted); }
+.event-log dd { position: relative; margin: 0; padding: 0.45rem 0 0.45rem 1.2rem; border-left: 2px solid var(--chart-neutral); }
+.event-log dd::before { content: ''; position: absolute; left: -6px; top: 1rem; width: 10px; height: 10px; border-radius: 50%; background: var(--fg); }
