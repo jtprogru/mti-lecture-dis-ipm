@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" fill="none">
+  <title>Контур защиты обработчика</title>
+  <rect x="1" y="1" width="358" height="262" rx="24" fill="#24273a"/>
+  <g stroke="#545972" stroke-width="1" stroke-dasharray="3 6"><path d="M24 64h312M24 136h312M24 208h312M72 22v218M180 22v218M288 22v218"/></g>
+  <g stroke="#cad3f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 130h82m-10-9 10 9-10 9M242 130h91m-10-9 10 9-10 9"/>
+    <rect x="112" y="87" width="118" height="33" rx="7" fill="#363a4f"/><rect x="112" y="126" width="118" height="33" rx="7" fill="#363a4f"/>
+    <path d="M127 103h36m-36 39h36"/><circle cx="211" cy="103" r="3" fill="#7dc4e4"/><circle cx="211" cy="142" r="3" fill="#7dc4e4"/>
+    <path d="M41 114v-12m12 12V93m12 21V87m12 27V80" stroke="#f5a97f"/>
+  </g>
+  <g stroke="#7dc4e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M286 146v42a17 17 0 0 1-17 17H90a17 17 0 0 1-17-17v-34m-8 9 8-9 8 9"/>
+    <path d="m155 185 19 6 19-6v15q0 17-19 27-19-10-19-27z" fill="#24273a"/><path d="m166 204 6 6 11-13"/>
+  </g>
+</svg>

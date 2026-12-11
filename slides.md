@@ -31,3 +31,7 @@ src: ./pages/00-intro/01-speaker.md
 ---
 src: ./pages/00-intro/01-plan.md
 ---
+
+---
+src: ./pages/01-dis/practices.md
+---

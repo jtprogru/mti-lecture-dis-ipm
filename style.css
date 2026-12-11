@@ -3,3 +3,28 @@
 :root {
   --mascot-ink: var(--fg-muted);
 }
+
+/* Оставляем место под вывод после таблицы и постоянный футер Bear. */
+.slidev-layout table :is(th, td) {
+  padding-block: 0.45rem;
+}
+
+.section-art {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+.section-art img { display: block; width: 100%; }
+.section-art h1 { overflow-wrap: normal; }
+
+.practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0; }
+.practice-icon { display: block; font-size: 2rem; color: var(--fg); margin: 0.8rem 0; }
+
+.time-budget {
+  display: grid; grid-template-columns: 5fr 1fr 5fr;
+  margin: 1.3rem 0; border: 1px solid var(--chart-neutral); border-radius: 0.5rem; overflow: hidden;
+}
+.time-budget span { text-align: center; padding: 0.7rem 0; font-weight: 700; background: var(--bg-elev); }
+.time-budget span:nth-child(2) { border-inline: 1px dashed var(--fg-muted); background: var(--bg); }
+.time-budget span:last-child { background: color-mix(in srgb, var(--accent-400) 18%, var(--bg)); }
