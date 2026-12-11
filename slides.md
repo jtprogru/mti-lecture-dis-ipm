@@ -47,3 +47,7 @@ src: ./pages/02-incident/response.md
 ---
 src: ./pages/02-incident/recovery.md
 ---
+
+---
+src: ./pages/02-incident/cases.md
+---

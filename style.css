@@ -15,8 +15,9 @@
   align-items: center;
   gap: 2rem;
 }
-.section-art img { display: block; width: 100%; }
+.section-art img, .case-figure { display: block; width: 100%; }
 .section-art h1 { overflow-wrap: normal; }
+.case-figure { max-height: 8.5rem; margin-block: 1rem; }
 
 .practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5rem 0; }
 .practice-icon { display: block; font-size: 2rem; color: var(--fg); margin: 0.8rem 0; }
@@ -36,6 +37,7 @@
 
 /* Ширина интервалов пропорциональна минутам в конкретном разборе. */
 .recovery-clock { position: relative; display: grid; grid-template-columns: 15fr 50fr; margin: 2rem 0; }
+.recovery-clock.cf-clock { grid-template-columns: 27fr 43fr; }
 .recovery-clock b, .recovery-clock strong { display: block; font-size: 0.95rem; }
 .recovery-clock strong { position: absolute; top: 0; right: 0; }
 .recovery-clock span { display: block; padding: 0.5rem 0; margin-top: 0.4rem; border-top: 7px solid var(--chart-neutral); }

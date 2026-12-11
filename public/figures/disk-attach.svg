@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 145" font-family="system-ui,sans-serif">
+  <title>Где остановилось подключение диска</title>
+  <rect width="760" height="145" rx="18" fill="#24273a"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <rect x="33" y="32" width="83" height="49" rx="6" stroke="#cad3f5"/><path d="M75 82v12m-20 1h40m31-37h51m-8-7 8 7-8 7" stroke="#cad3f5"/>
+    <rect x="191" y="15" width="321" height="111" rx="12" stroke="#7dc4e4"/>
+    <g fill="#363a4f" stroke="#7dc4e4"><path id="pod" d="m218 59 13-7 13 7v15l-13 7-13-7z"/><use href="#pod" x="49"/><use href="#pod" x="98"/><use href="#pod" x="147"/><use href="#pod" x="196"/></g>
+    <path d="M522 59h28m26 0h46" stroke="#a5adcb" stroke-dasharray="5 5"/><path d="m551 48 20 21m0-21-20 21" stroke="#ed8796"/>
+    <g stroke="#a5adcb"><ellipse cx="680" cy="42" rx="33" ry="10"/><path d="M647 42v35c0 14 66 14 66 0V42m-66 18c0 14 66 14 66 0"/></g>
+  </g>
+  <g fill="#cad3f5" font-size="16" text-anchor="middle"><text x="75" y="119">ВМ клиента</text><text x="352" y="40">Один узел</text><text x="352" y="108">5 подов ждут сеть</text><text x="670" y="119">Том не вызван</text></g>
+</svg>
