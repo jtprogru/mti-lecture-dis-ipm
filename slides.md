@@ -51,3 +51,11 @@ src: ./pages/02-incident/recovery.md
 ---
 src: ./pages/02-incident/cases.md
 ---
+
+---
+src: ./pages/03-outro/01-sources.md
+---
+
+---
+src: ./pages/03-outro/contacts.md
+---
