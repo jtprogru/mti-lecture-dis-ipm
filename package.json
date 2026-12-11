@@ -1,0 +1,25 @@
+{
+  "name": "mti-lecture-dis-ipm",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "slidev-theme-bear": "github:jtprogru/slidev-theme-bear#v0.3.3",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.66.0"
+  },
+  "overrides": {
+    "dompurify": "^3.5.1",
+    "@hono/node-server": "^2.1.11",
+    "image-size": "^2.3.0",
+    "katex": "^0.19.1",
+    "lodash-es": "^4.18.1"
+  }
+}
