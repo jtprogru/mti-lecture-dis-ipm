@@ -33,3 +33,10 @@
 .event-log dt { font-variant-numeric: tabular-nums; padding: 0.45rem 1.2rem 0.45rem 0; color: var(--fg-muted); }
 .event-log dd { position: relative; margin: 0; padding: 0.45rem 0 0.45rem 1.2rem; border-left: 2px solid var(--chart-neutral); }
 .event-log dd::before { content: ''; position: absolute; left: -6px; top: 1rem; width: 10px; height: 10px; border-radius: 50%; background: var(--fg); }
+
+/* Ширина интервалов пропорциональна минутам в конкретном разборе. */
+.recovery-clock { position: relative; display: grid; grid-template-columns: 15fr 50fr; margin: 2rem 0; }
+.recovery-clock b, .recovery-clock strong { display: block; font-size: 0.95rem; }
+.recovery-clock strong { position: absolute; top: 0; right: 0; }
+.recovery-clock span { display: block; padding: 0.5rem 0; margin-top: 0.4rem; border-top: 7px solid var(--chart-neutral); }
+.recovery-clock div + div span { border-color: var(--accent-400); border-left: 2px solid var(--bg); padding-left: 0.5rem; }

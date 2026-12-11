@@ -43,3 +43,7 @@ src: ./pages/01-dis/experiment.md
 ---
 src: ./pages/02-incident/response.md
 ---
+
+---
+src: ./pages/02-incident/recovery.md
+---
