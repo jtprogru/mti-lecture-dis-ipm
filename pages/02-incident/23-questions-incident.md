@@ -2,7 +2,7 @@
 routeAlias: questions-incident
 ---
 
-<Kicker>Часть II · Вопросы для обсуждения</Kicker>
+<Kicker>После сбоя · вопросы для обсуждения</Kicker>
 
 # Вы ведёте инцидент. Что решите?
 
